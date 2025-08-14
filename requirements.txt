@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+matplotlib
+opencv-python
+numpy
+torch
+torchvision
+seaborn
+pillow
+pytorch-gradcam
